@@ -1,0 +1,1 @@
+<sup>_Except where otherwise noted, the Vizanti wiki is licensed under the BSD 3-Clause License_</sup>
