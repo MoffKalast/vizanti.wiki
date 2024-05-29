@@ -1,6 +1,7 @@
 ### Getting started
 
-As the readme states, once the backend is running in ROS, then navigating to `http://<host_ip>:5000` in your browser should display the web app client.
+As the readme states, once the backend is running in ROS, then navigating to `http://<host_ip>:5000` in your browser should display the web app client. If you need to adapt the stock setup, see [the advanced config guide
+](https://github.com/MoffKalast/vizanti/wiki/Advanced-Configuration) for tips and tricks.
 
 Check [the browser compatibility guide](https://github.com/MoffKalast/vizanti/wiki/Browser-compatibility-guide) on more info regarding what works best.
 
