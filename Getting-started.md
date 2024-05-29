@@ -1,5 +1,3 @@
-## Getting started
-
 As the readme states, once the backend is running in ROS, then navigating to `http://<host_ip>:5000` in your browser should display the web app client.
 
 Check [the browser compatibility guide](https://github.com/MoffKalast/vizanti/wiki/Browser-compatibility-guide) on more info regarding what works best.
