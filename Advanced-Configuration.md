@@ -39,4 +39,4 @@ default_widget_config = launch.substitutions.LaunchConfiguration('default_widget
 
 ## Multiple Concurrent Configs
 
-[Here is a short discussion](https://github.com/MoffKalast/vizanti/discussions/69#discussioncomment-8948904) on how to duplicate the static serve flask node in order to have two concurrent save files on separate ports.
+[Here is a short discussion](https://github.com/MoffKalast/vizanti/discussions/69) on how to duplicate the static serve flask node in order to have two concurrent save files on separate ports.
