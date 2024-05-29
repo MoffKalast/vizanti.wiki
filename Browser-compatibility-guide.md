@@ -1,7 +1,7 @@
 |            | Windows | Linux | MacOS | iOS | Android |
 |------------|---------|-------|-------|-----|---------|
 | **Chrome** | ✓      | ✓     | ?      | N/A   |   ✓    |
-| **Firefox**| ✓      | 🐢     | ?     | N/A   |   ✓    |
+| **Firefox**| ✓      | 🐢     | ?     | N/A   |   🐢    |
 | **Safari** | N/A      | N/A      | ✓     | ✓   |   N/A    |
 
 🐢 - Slow rendering
