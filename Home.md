@@ -1,12 +1,3 @@
-# Browser and Operating System Compatibility Info
-|            | Windows | Linux | MacOS | iOS | Android |
-|------------|---------|-------|-------|-----|---------|
-| **Chrome** | ✓      | ✓     | ✓      | N/A   |   ✓    |
-| **Firefox**| ✓      | 🐢     | ✓     | N/A   |   ✓    |
-| **Safari** | N/A      | N/A      | ✓     | ✓   |   N/A    |
-
-🐢 - Slow rendering
-
 # Widget Feature list
 
 ## General Tools & Configuration
