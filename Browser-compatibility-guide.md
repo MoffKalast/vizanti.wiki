@@ -1,12 +1,12 @@
 |            | Windows | Linux | MacOS | iOS | Android |
 |------------|---------|-------|-------|-----|---------|
-| **Chrome** | ✓      | ✓     | ?      | N/A   |   ✓    |
-| **Firefox**| ✓      | 🐢     | ?     | N/A   |   🐢    |
+| **Chrome** | ✓      | ✓     | ❓      | N/A   |   ✓    |
+| **Firefox**| ✓      | 🐢     | ❓     | N/A   |   🐢    |
 | **Safari** | N/A      | N/A      | ✓     | ✓   |   N/A    |
 
 🐢 Slow rendering
 
-? Untested
+❓ Untested
 
 Vizanti should generally work with all browsers, and contains considerable hacky workarounds for e.g. Safari support on iOS without HTTPS. 
 
