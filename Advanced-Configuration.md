@@ -34,3 +34,9 @@ And ROS 2:
 ```python
 default_widget_config = launch.substitutions.LaunchConfiguration('default_widget_config', default='~/your_custom_config.json')
 ```
+
+-----------
+
+## Separate Vizanti configs in the same browser
+
+[Here is a short discussion](https://github.com/MoffKalast/vizanti/discussions/69#discussioncomment-8948904) on how to duplicate the static serve flask node in order to have two concurrent save files on separate ports.
