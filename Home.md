@@ -11,7 +11,7 @@ Aside from the required ones, custom widgets can be added to the navbar to custo
 
 **Note: Some icons open setup modals instantly, while others use a single press to trigger actions and use a long press to open the modal.**
 
-You can also checkout [the list of demo videos](https://github.com/MoffKalast/vizanti/wiki/Demo-Videos) for a better feel of how it all works in principle.
+You can also reference [the list of demo videos](https://github.com/MoffKalast/vizanti/wiki/Demo-Videos) for a better feel of how it all works in principle.
 
 -------
 
