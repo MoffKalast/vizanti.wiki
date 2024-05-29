@@ -5,6 +5,7 @@
 | **Safari** | N/A      | N/A      | ✓     | ✓   |   N/A    |
 
 🐢 - Slow rendering
+
 ? - Untested
 
 Vizanti should generally work with all browsers, and contains considerable hacky workarounds for e.g. Safari support on iOS without HTTPS. 
