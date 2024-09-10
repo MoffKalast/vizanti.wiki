@@ -1,6 +1,12 @@
+### New to ROS?
+
+The installation instructions presume that either [ROS Noetic](https://wiki.ros.org/noetic/Installation) or [ROS 2 Humble](https://docs.ros.org/en/humble/Installation.html) is installed.
+
+You can find the setup instructions for Noetic [in the main branch readme](https://github.com/MoffKalast/vizanti/blob/noetic-devel/ReadMe.md) and [Humble on the ros2 branch](https://github.com/MoffKalast/vizanti/blob/ros2/ReadMe.md).
+
 ### Getting started
 
-As the readme states, once the backend is running in ROS, then navigating to `http://<host_ip>:5000` in your browser should display the web app client. If you need to adapt the stock setup, see [the advanced config guide
+As the readme states, once the backend is launched, navigating to `http://<host_ip>:5000` in your browser should display the web app client. If you need to adapt the stock setup, see [the advanced config guide
 ](https://github.com/MoffKalast/vizanti/wiki/Advanced-Configuration) for tips and tricks.
 
 Check [the browser compatibility guide](https://github.com/MoffKalast/vizanti/wiki/Browser-compatibility-guide) on more info regarding what works best.
