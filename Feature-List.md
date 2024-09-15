@@ -29,10 +29,6 @@ Aside from the required ones, custom widgets can be added to the navbar to custo
 | ![button](https://github.com/MoffKalast/vizanti/assets/9977799/344c340d-4735-4de8-a98e-332e5e27b600) | Button | std_msgs/Bool, std_msgs/Empty | A button with customizable text that displays the last message sent on a Bool topic and sends the inverse to toggle it when pressed. Also supports just sending messages to an Empty topic. Long press to open setup menu. |
 | ![altimeter_green](https://github.com/MoffKalast/vizanti/assets/9977799/134d15e4-4084-4dd5-8781-a93a92684e63) ![altimeter](https://github.com/MoffKalast/vizanti/assets/9977799/80ba6f13-3154-4ad3-92a4-430275e533f0) | Altimeter | std_msgs/Float32 | A side indicator that renders the Z value of a TF frame as depth/altitude depending on mode. Clicking the altimeter will publish a metric value as a Float32 value to the selected topic, so it can be used for marking a target depth/altitude. A yellow indicator arrow will display the last valid value received on the target topic. |
 
-
-
-
-
 ---
 
 ## Data Visualization
@@ -52,3 +48,4 @@ Aside from the required ones, custom widgets can be added to the navbar to custo
 | ![posewithcovariancestamped](https://github.com/MoffKalast/vizanti/assets/9977799/356f3192-d135-43a1-8b08-b2deadf1da69) | Pose with Covariance (Stamped) | geometry_msgs/PoseWithCovarianceStamped | Display a PoseWithCovarianceStamped message. The covariance rendering is currently experimental and will likely only display correctly for spherical covariance. |
 | ![posearray](https://github.com/MoffKalast/vizanti/assets/9977799/540c39af-31ad-4525-b916-905878691c35) | Pose Array | geometry_msgs/PoseArray | Display a PoseArray message. Throttled to 15 hz. |
 | ![temp](https://github.com/MoffKalast/vizanti/assets/9977799/c8f343c8-8251-4b34-bd14-43d160198550) | Temperature | sensor_msgs/Temperature | Display a Temperature message. Only as a widget for now, not on the view itself. |
+| ![speedometer_icon](https://github.com/user-attachments/assets/6ff4f2a7-a13a-4fc7-8c3d-8b2519384b5f) | Speedometer| / | An indicator that tracks the relative speed of any two TF links and can display the value in various units. |
