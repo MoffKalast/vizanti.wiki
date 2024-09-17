@@ -26,13 +26,15 @@ You can also reference [the list of demo videos](https://github.com/MoffKalast/v
 
 | Setup                | Noetic (ROS 1) | Humble (ROS 2) | Iron (ROS 2) | Jazzy (ROS 2) |
 |----------------------|----------------|----------------|--------------|---------------|
-| Vizanti + Rosbridge  | 🟢      | 🔶      | ❓    | 🟥     |
-| Vizanti + RWS        | N/A      | 🔶      | ❓    | 🟥     |
+| Vizanti + Rosbridge  | 🟢      | 🟡      | ❓    | 🔶     |
+| Vizanti + RWS        | N/A      | 🟡      | ❓    | 🟥     |
 
 🟢 stable, all features should work
 
-🔶 experimental, most features should work
+🟡 experimental, most features should work
 
 ❓ untested 
+
+🔶 technically works, but rosbridge_suite needs to be cloned and built from source
 
 🟥 no support (yet)
