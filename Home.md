@@ -1,8 +1,11 @@
 ### New to ROS?
 
-The installation instructions presume that either [ROS Noetic](https://wiki.ros.org/noetic/Installation) or [ROS 2 Humble](https://docs.ros.org/en/humble/Installation.html) is installed.
+The installation instructions presume that one of the following is installed:
+- [ROS Noetic](https://wiki.ros.org/noetic/Installation) on Ubuntu 20.04
+- [ROS 2 Humble](https://docs.ros.org/en/humble/Installation.html) on Ubuntu 22.04
+- [ROS 2 Jazzy](https://docs.ros.org/en/jazzy/Installation.html) on Ubuntu 24.04
 
-You can find the setup instructions for Noetic [in the main branch readme](https://github.com/MoffKalast/vizanti/blob/noetic-devel/ReadMe.md) and [Humble on the ros2 branch](https://github.com/MoffKalast/vizanti/blob/ros2/ReadMe.md).
+You can find the setup instructions for Noetic [in the main branch readme](https://github.com/MoffKalast/vizanti/blob/noetic-devel/ReadMe.md) and [Humble/Jazzy on the ros2 branch](https://github.com/MoffKalast/vizanti/blob/ros2/ReadMe.md).
 
 ### Getting started
 
@@ -27,7 +30,7 @@ You can also reference [the list of demo videos](https://github.com/MoffKalast/v
 | Setup                | Noetic (ROS 1) | Humble (ROS 2) | Iron (ROS 2) | Jazzy (ROS 2) |
 |----------------------|----------------|----------------|--------------|---------------|
 | Vizanti + Rosbridge  | 🟢      | 🟡      | ❓    | 🔶     |
-| Vizanti + RWS        | N/A      | 🟡      | ❓    | 🟥     |
+| Vizanti + RWS        | N/A      | 🟡      | ❓    | 🟡     |
 
 🟢 stable, all features should work
 
@@ -35,6 +38,6 @@ You can also reference [the list of demo videos](https://github.com/MoffKalast/v
 
 ❓ untested 
 
-🔶 technically works, but rosbridge_suite needs to be cloned and built from source
+🔶 rosbridge_suite needs to be cloned and built from source
 
 🟥 no support (yet)
