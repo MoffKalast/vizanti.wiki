@@ -33,8 +33,10 @@ Aside from the required ones, custom widgets can be added to the navbar to custo
 
 ## Data Visualization
 
+
 | Icon | Name | Message Type | Description |
 |------|------|--------------|-------------|
+| ![odom](https://github.com/user-attachments/assets/e4a7a3a4-f9ca-458c-b487-b462e9fa9d0a) | Pose Tracker| tf2_msgs/TFMessage, nav_msgs/Odometry | An analogue to the Odometry widget in Rviz that renders the received history of a pose as a line with arrows, either from a topic or from any transform frame. |
 | ![map](https://github.com/MoffKalast/vizanti/assets/9977799/e0544bec-1a3d-4c15-acc8-c9c1a72b7671) | Map | nav_msgs/OccupancyGrid | Display an OccupancyGrid. Also has some experimental map_server controls for saving and loading maps. |
 | ![satelite](https://github.com/MoffKalast/vizanti/assets/9977799/17b23cf0-fb5a-4b2c-b329-ef6e55e59c22) | Satellite Tiles | sensor_msgs/msg/NavSatFix | Display satellite imagery, by default from OpenStreetMap. Requires a Fix origin with the correct frame in its header. |
 | ![gridcells](https://github.com/MoffKalast/vizanti/assets/9977799/ae03f3a1-3152-4899-bef0-a940ce712540) | GridCells | nav_msgs/msg/GridCells | Displays a grid of cells. |
@@ -48,4 +50,4 @@ Aside from the required ones, custom widgets can be added to the navbar to custo
 | ![posewithcovariancestamped](https://github.com/MoffKalast/vizanti/assets/9977799/356f3192-d135-43a1-8b08-b2deadf1da69) | Pose with Covariance (Stamped) | geometry_msgs/PoseWithCovarianceStamped | Display a PoseWithCovarianceStamped message. The covariance rendering is currently experimental and will likely only display correctly for spherical covariance. |
 | ![posearray](https://github.com/MoffKalast/vizanti/assets/9977799/540c39af-31ad-4525-b916-905878691c35) | Pose Array | geometry_msgs/PoseArray | Display a PoseArray message. Throttled to 15 hz. |
 | ![temp](https://github.com/MoffKalast/vizanti/assets/9977799/c8f343c8-8251-4b34-bd14-43d160198550) | Temperature | sensor_msgs/Temperature | Display a Temperature message. Only as a widget for now, not on the view itself. |
-| ![speedometer_icon](https://github.com/user-attachments/assets/6ff4f2a7-a13a-4fc7-8c3d-8b2519384b5f) | Speedometer| / | An indicator that tracks the relative speed of any two TF links and can display the value in various units. |
+| ![speedometer_icon](https://github.com/user-attachments/assets/6ff4f2a7-a13a-4fc7-8c3d-8b2519384b5f) | Speedometer| tf2_msgs/TFMessage | An indicator that tracks the relative speed of any two TF links and can display the value in various units. |
