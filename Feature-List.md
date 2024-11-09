@@ -12,7 +12,7 @@ Aside from the required ones, custom widgets can be added to the navbar to custo
 | ![robotmodel](https://github.com/MoffKalast/vizanti/assets/9977799/593fd0a1-b204-431c-bb49-1c0514b72530) | Robot Model | Renders a 2D sprite to represent the robot model or any specific TF link. |
 | ![reconfigure](https://github.com/MoffKalast/vizanti/assets/9977799/f71f1c6b-52a5-4a26-9362-f626b73ea778) | Param Reconfigure | Adjust values of all nodes with reconfigurable parameters. Works through dynamic_reconfigure in Noetic, and standard node parameters in ROS 2. |
 | ![rosbag](https://github.com/MoffKalast/vizanti/assets/9977799/728872a5-3d55-4bc8-91d1-5af34acf39f4) | Bag Recorder | Recording specified topics by calling rosbag record via proxy. |
-| ![nodemgr](https://github.com/MoffKalast/vizanti/assets/9977799/1b6bcef3-6443-4797-a69d-c6b039d4ea39) | Node Manager | See info printouts of a specific node, kill nodes, launch nodes, that sort of thing. |
+| ![nodemgr](https://github.com/MoffKalast/vizanti/assets/9977799/1b6bcef3-6443-4797-a69d-c6b039d4ea39) | Node Manager | Launch nodes, kill nodes, see information about nodes and run other node debugging tools. |
 | ![add](https://github.com/MoffKalast/vizanti/assets/9977799/4ce667aa-0c08-4e4d-861f-86c9015d15aa) | Add new visualizer/widget | Self explanatory. |
 
 ---
