@@ -7,7 +7,7 @@ Aside from the required ones, custom widgets can be added to the navbar to custo
 | Icon | Name | Description |
 |------|------|-------------|
 | ![settings](https://github.com/MoffKalast/vizanti/assets/9977799/eca26a9c-22f6-46cf-8356-ae49ae821578) | Global Settings | Set the background color and the fixed TF frame. Also has a button to reset the camera view to zero and default zoom. |
-| ![grid](https://github.com/MoffKalast/vizanti/assets/9977799/7485204d-e781-4164-8045-7ad573a26465) | Grid | The adjustable metric grid. Currently renders only in the fixed frame. |
+| ![grid](https://github.com/user-attachments/assets/ec3d2c03-c3f4-42b2-988e-4223504b7976) | Grid | The adjustable metric grid. Currently renders only in the fixed frame. |
 | ![tf](https://github.com/MoffKalast/vizanti/assets/9977799/6179c90d-2077-42b2-a69a-2afd9891d0c6) | TF | Renders TF frames, same options as in RViz for the most part. |
 | ![robotmodel](https://github.com/MoffKalast/vizanti/assets/9977799/593fd0a1-b204-431c-bb49-1c0514b72530) | Robot Model | Renders a 2D sprite to represent the robot model or any specific TF link. |
 | ![reconfigure](https://github.com/MoffKalast/vizanti/assets/9977799/f71f1c6b-52a5-4a26-9362-f626b73ea778) | Dynamic Reconfigure | Adjust configurations of all nodes supporting dynamic reconfigure params. Currently rather slow to load and update, but will make sure parameters are current. It treats ints as floats due to type autodetection problems. |
@@ -50,4 +50,4 @@ Aside from the required ones, custom widgets can be added to the navbar to custo
 | ![posewithcovariancestamped](https://github.com/MoffKalast/vizanti/assets/9977799/356f3192-d135-43a1-8b08-b2deadf1da69) | Pose with Covariance (Stamped) | geometry_msgs/PoseWithCovarianceStamped | Display a PoseWithCovarianceStamped message. The covariance rendering is currently experimental and will likely only display correctly for spherical covariance. |
 | ![posearray](https://github.com/MoffKalast/vizanti/assets/9977799/540c39af-31ad-4525-b916-905878691c35) | Pose Array | geometry_msgs/PoseArray | Display a PoseArray message. Throttled to 15 hz. |
 | ![temp](https://github.com/MoffKalast/vizanti/assets/9977799/c8f343c8-8251-4b34-bd14-43d160198550) | Temperature | sensor_msgs/Temperature | Display a Temperature message. Only as a widget for now, not on the view itself. |
-| ![speedometer_icon](https://github.com/user-attachments/assets/6ff4f2a7-a13a-4fc7-8c3d-8b2519384b5f) | Speedometer| tf2_msgs/TFMessage | An indicator that tracks the relative speed of any two TF links and can display the value in various units. |
+| ![speedometer_icon](https://github.com/user-attachments/assets/6900e33b-9fea-4381-9191-77ff69de1afb) | Speedometer| tf2_msgs/TFMessage | An indicator that tracks the relative speed of any two TF links and can display the value in various units. |
