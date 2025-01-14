@@ -5,39 +5,64 @@ The installation instructions presume that one of the following is installed:
 - [ROS 2 Humble](https://docs.ros.org/en/humble/Installation.html) on Ubuntu 22.04
 - [ROS 2 Jazzy](https://docs.ros.org/en/jazzy/Installation.html) on Ubuntu 24.04
 
-You can find the setup instructions for Noetic [in the main branch readme](https://github.com/MoffKalast/vizanti/blob/noetic-devel/ReadMe.md) and [Humble/Jazzy on the ros2 branch](https://github.com/MoffKalast/vizanti/blob/ros2/ReadMe.md).
+You can find the setup instructions for Noetic [in the main branch readme](https://github.com/MoffKalast/vizanti/blob/noetic-devel/ReadMe.md) and Humble/Jazzy on [the ros2 branch](https://github.com/MoffKalast/vizanti/blob/ros2/ReadMe.md).
 
-### Getting started
+&nbsp;
 
-As the readme states, once the backend is launched, navigating to `http://<host_ip>:5000` in your browser should display the web app client. If you need to adapt the stock setup, see [the advanced config guide
-](https://github.com/MoffKalast/vizanti/wiki/Advanced-Configuration) for tips and tricks.
+# Getting started
 
-Check [the browser compatibility guide](https://github.com/MoffKalast/vizanti/wiki/Browser-compatibility-guide) on more info regarding what works best.
+Once the backend is launched (with one of the many options in the main readme), navigating to `http://<host_ip>:5000` in your browser should display the web app client.
+
+#### 👉 Most widget icons open setup menus with a click, but some require a long press to open the menu and a single click to trigger actions.
 
 Clicking the <img src="https://github.com/MoffKalast/vizanti/assets/9977799/4ce667aa-0c08-4e4d-861f-86c9015d15aa" alt="drawing" width="20"/>
- button lets you add widgets to display and send data to ROS topics. Check [the feature list](https://github.com/MoffKalast/vizanti/wiki/Feature-List) for a rundown of all widgets and the messages they support.
+ button lets you add widgets to display and send data to ROS topics. Check [the feature list](https://github.com/MoffKalast/vizanti/wiki/Feature-List) for a rundown of all widgets and the messages they support, most are implementations of familiar visualizers seen in RViz.
 
-Aside from the required ones, custom widgets can be added to the navbar to customize functionality for a given robot and test setup.
+### Demo Videos
 
-**Note: Some icons open setup modals instantly, while others use a single press to trigger actions and use a long press to open the modal.**
+You can reference [the list of demo videos](https://github.com/MoffKalast/vizanti/wiki/Demo-Videos) for a better feel of how it all works in principle.
 
-You can also reference [the list of demo videos](https://github.com/MoffKalast/vizanti/wiki/Demo-Videos) for a better feel of how it all works in principle.
+### Advanced setup
 
--------
+If you need to host the server on another port, serve a stock config, or other custom changes, see [the advanced config guide
+](https://github.com/MoffKalast/vizanti/wiki/Advanced-Configuration) for tips and tricks.
 
-### ROS Distro support
+&nbsp;
 
-| Setup                | Noetic (ROS 1) | Humble (ROS 2) | Iron (ROS 2) | Jazzy (ROS 2) |
-|----------------------|----------------|----------------|--------------|---------------|
-| Vizanti + Rosbridge  | 🟢      | 🟡      | ❓    | 🔶     |
-| Vizanti + RWS        | N/A      | 🟡      | ❓    | 🟡     |
+
+
+## ROS Distro support
+
+| Setup                | Noetic (ROS 1) | Humble (ROS 2) |  Jazzy (ROS 2) |
+|----------------------|----------------|----------------|---------------|
+| Vizanti + Rosbridge  |        🟢      |       🟡      |       🟡     |
+| Vizanti + RWS        |       N/A      |        🟢      |       🟢     |
 
 🟢 stable, all features should work
 
-🟡 experimental, most features should work
+🟡 lower message throughput, higher CPU usage
 
 ❓ untested 
 
-🔶 rosbridge_suite needs to be cloned and built from source
-
 🟥 no support (yet)
+
+&nbsp;
+
+
+## Browser compatibility guide
+
+|            | Windows | Linux | MacOS | iOS | Android |
+|------------|---------|-------|-------|-----|---------|
+| **Chrome** | ✓      | ✓     | ❓     | N/A   |   ✓    |
+| **Firefox**| ✓      | 🐢    | ❓     | N/A   |   🐢    |
+| **Safari** | N/A     | N/A   | ✓     | ✓   |   N/A    |
+
+🐢 Slow rendering
+
+❓ Untested
+
+Vizanti should generally work with all browsers, and contains considerable hacky workarounds for e.g. Safari support on iOS without HTTPS. 
+
+In practice though, it's most often tested using Chrome on Android, Windows, and Ubuntu so those environments are likely to have fewer bugs and better performance.
+
+If you are seeing unusually slow rendering in Chrome on Linux, set "Force color profile" to "sRGB" in `chrome://flags/#force-color-profile`. This should speed up canvas rendering.
