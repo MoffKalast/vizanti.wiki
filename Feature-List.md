@@ -2,11 +2,13 @@ Aside from the required ones, custom widgets can be added to the navbar to custo
 
 **Note: Some icons open setup modals instantly, while others use a single press to trigger actions and use a long press to open the modal.**
 
+
 ## General Tools & Configuration
 
 | Icon | Name | Description |
 |------|------|-------------|
 | ![settings](https://github.com/MoffKalast/vizanti/assets/9977799/eca26a9c-22f6-46cf-8356-ae49ae821578) | Global Settings | Set the background color and the fixed TF frame. Also has a button to reset the camera view to zero and default zoom. |
+| ![rosbridge](https://github.com/user-attachments/assets/b480a38b-055a-4534-9227-31e3b1f72198) | Rosbridge | Showing the backend connection status. Green if a rosbridge compatible server is connected, yellow if attempting to reconnect, red if the connection has been lost. |
 | ![grid](https://github.com/user-attachments/assets/ec3d2c03-c3f4-42b2-988e-4223504b7976) | Grid | The adjustable metric grid. Currently renders only in the fixed frame. |
 | ![tf](https://github.com/MoffKalast/vizanti/assets/9977799/6179c90d-2077-42b2-a69a-2afd9891d0c6) | TF | Renders TF frames, same options as in RViz for the most part. |
 | ![robotmodel](https://github.com/MoffKalast/vizanti/assets/9977799/593fd0a1-b204-431c-bb49-1c0514b72530) | Robot Model | Renders a 2D sprite to represent the robot model or any specific TF link. |
