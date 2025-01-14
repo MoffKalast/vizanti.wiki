@@ -15,7 +15,7 @@ Once the backend is launched (with one of the many options in the main readme), 
 
 #### 👉 Most widget icons open setup menus with a click, but some require a long press to open the menu and a single click to trigger actions.
 
-Clicking the <img src="https://github.com/MoffKalast/vizanti/assets/9977799/4ce667aa-0c08-4e4d-861f-86c9015d15aa" alt="drawing" width="20"/>
+Clicking the <img src="https://github.com/MoffKalast/vizanti/assets/9977799/4ce667aa-0c08-4e4d-861f-86c9015d15aa" alt="drawing" width="25"/>
  button lets you add widgets to display and send data to ROS topics. Check [the feature list](https://github.com/MoffKalast/vizanti/wiki/Feature-List) for a rundown of all widgets and the messages they support, most are implementations of familiar visualizers seen in RViz.
 
 ### Demo Videos
