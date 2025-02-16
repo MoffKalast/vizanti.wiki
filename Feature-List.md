@@ -36,8 +36,11 @@ Aside from the required ones, custom widgets can be added to the navbar to custo
 ## Data Visualization
 
 
+
+
 | Icon | Name | Message Type | Description |
 |------|------|--------------|-------------|
+| ![inspector](https://github.com/user-attachments/assets/ff5ac216-1c7d-4d0e-81e7-a3c240def116) | Topic Inspector| Any | A raw text visualizer for topic data, and publisher/subscriber info analogous to rostopic echo and info. |
 | ![odom](https://github.com/user-attachments/assets/e4a7a3a4-f9ca-458c-b487-b462e9fa9d0a) | Pose Tracker| tf2_msgs/TFMessage, nav_msgs/Odometry | An analogue to the Odometry widget in Rviz that renders the received history of a pose as a line with arrows, either from a topic or from any transform frame. |
 | ![map](https://github.com/MoffKalast/vizanti/assets/9977799/e0544bec-1a3d-4c15-acc8-c9c1a72b7671) | Map | nav_msgs/OccupancyGrid | Display an OccupancyGrid. Also has some experimental map_server controls for saving and loading maps. |
 | ![satelite](https://github.com/MoffKalast/vizanti/assets/9977799/17b23cf0-fb5a-4b2c-b329-ef6e55e59c22) | Satellite Tiles | sensor_msgs/msg/NavSatFix | Display satellite imagery, by default from OpenStreetMap. Requires a Fix origin with the correct frame in its header. |
