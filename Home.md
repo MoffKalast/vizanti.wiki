@@ -6,7 +6,7 @@ The installation instructions presume that one of the following is installed:
 - [ROS 2 Humble](https://docs.ros.org/en/humble/Installation.html) on Ubuntu 22.04
 - [ROS 2 Jazzy](https://docs.ros.org/en/jazzy/Installation.html) on Ubuntu 24.04
 
-You can find the setup instructions for Noetic/One [in the main branch readme](https://github.com/MoffKalast/vizanti/blob/noetic-devel/ReadMe.md) and Humble/Jazzy on [the ros2 branch](https://github.com/MoffKalast/vizanti/blob/ros2/ReadMe.md).
+You can find the setup instructions for Noetic/One [in the main branch readme](https://github.com/MoffKalast/vizanti/blob/ros1/ReadMe.md) and Humble/Jazzy on [the ros2 branch](https://github.com/MoffKalast/vizanti/blob/ros2/ReadMe.md).
 
 &nbsp;
 
