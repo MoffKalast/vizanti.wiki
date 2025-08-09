@@ -34,10 +34,10 @@ If you need to host the server on another port, serve a stock config, or other c
 
 ## ROS Distro support
 
-| Setup                | Noetic (ROS 1) | Humble (ROS 2) |  Jazzy (ROS 2) |
-|----------------------|----------------|----------------|---------------|
-| Vizanti + Rosbridge  |        🟢      |       🟡      |       🟡     |
-| Vizanti + RWS        |       N/A      |        🟢      |       🟢     |
+| Setup                | Noetic (ROS 1) | One (ROS 1) | Humble (ROS 2) |  Jazzy (ROS 2) |
+|----------------------|----------------|----------------|---------------|---------------|
+| Vizanti + Rosbridge  |        🟢     |       🟢      |       🟡      |       🟡     |
+| Vizanti + RWS        |       N/A      |        N/A      |        🟢      |       🟢     |
 
 🟢 stable, all features should work
 
