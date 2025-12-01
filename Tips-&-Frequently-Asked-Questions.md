@@ -16,6 +16,12 @@ Check the Global Settings widget and select any of the currently known TF frames
 
 <br>
 
+## Will reloading the browser tab discard any changes?
+
+Any widgets you add and settings you modify should immediately save into localStorage, so you can F5 reload the page at any time if needed. If the rosbridge heartbeat drops out (e.g. due to unstable wifi) then the page will also automatically reload to reconnect all subscribers. 
+
+<br>
+
 ## Changing the port numbers
 
 By default Vizanti serves static content on port 5000 and sets up Rosbridge/RWS on 5001. This can be changed in the launch files:
