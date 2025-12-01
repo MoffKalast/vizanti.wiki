@@ -17,16 +17,13 @@ Once the backend is launched (with one of the many options in the main readme), 
 #### 👉 Most widget icons open setup menus with a click, but some require a long press to open the menu and a single click to trigger actions.
 
 Clicking the <img src="https://github.com/MoffKalast/vizanti/assets/9977799/4ce667aa-0c08-4e4d-861f-86c9015d15aa" alt="drawing" width="25"/>
- button lets you add widgets to display and send data to ROS topics. Check [the feature list](https://github.com/MoffKalast/vizanti/wiki/Feature-List) for a rundown of all widgets and the messages they support, most are implementations of familiar visualizers seen in RViz.
+ button lets you add widgets to display and send data to ROS topics.
+
+See [the FAQ for more info](https://github.com/MoffKalast/vizanti/wiki/Tips-&-Frequently-Asked-Questions) on usage and setup. Check [the feature list](https://github.com/MoffKalast/vizanti/wiki/Feature-List) for a rundown of all widgets and the messages they support, most are implementations of familiar visualizers seen in RViz.
 
 ### Demo Videos
 
 You can reference [the list of demo videos](https://github.com/MoffKalast/vizanti/wiki/Demo-Videos) for a better feel of how it all works in principle.
-
-### Advanced setup
-
-If you need to host the server on another port, serve a stock config, or other custom changes, see [the advanced config guide
-](https://github.com/MoffKalast/vizanti/wiki/Advanced-Configuration) for tips and tricks.
 
 &nbsp;
 
